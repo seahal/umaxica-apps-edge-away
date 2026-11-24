@@ -56,8 +56,8 @@ test('bare entry is not an About redirect and /about remains available', async (
   expect(json.status()).toBe(404);
   expect(await json.body()).toHaveLength(0);
   await page.goto('/');
-  await expect(page.getByRole('heading')).toContainText('ページが見つかりません');
-  await expect(page.getByRole('link', { name: 'UMAXICA Away について' })).toHaveAttribute(
+  await expect(page.getByRole('heading')).toContainText('Page not found');
+  await expect(page.getByRole('link', { name: 'About UMAXICA Away' })).toHaveAttribute(
     'href',
     '/about',
   );
