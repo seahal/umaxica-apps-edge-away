@@ -19,7 +19,7 @@
     "test:worker": "node scripts/test-worker.mjs"
   },
   "dependencies": {
-    "hono": "^4.13.19"
+    "hono": "^4.13.23"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "catalog:",
